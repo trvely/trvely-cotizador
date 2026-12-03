@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02",
- "generado_hora": "06:48",
+ "generado": "2026-12-03",
+ "generado_hora": "10:52",
  "acomodacion": "doble",
  "productos": [
   {
@@ -5657,7 +5657,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5778990,
+     5756990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5672,7 +5672,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7216990,
+     7180990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5687,7 +5687,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8577990,
+     8542990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5702,7 +5702,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5741990,
+     5716990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5727,8 +5727,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5741990,
-   "hasta": 8577990,
+   "desde": 5716990,
+   "hasta": 8542990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5744,7 +5744,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6022990,
+     5998990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5759,7 +5759,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7441990,
+     7403990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5774,7 +5774,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8838990,
+     8801990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5789,7 +5789,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5987990,
+     5960990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5814,8 +5814,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5987990,
-   "hasta": 8838990,
+   "desde": 5960990,
+   "hasta": 8801990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5831,7 +5831,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6782990,
+     6752990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5846,7 +5846,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     8228990,
+     8184990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5861,7 +5861,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9751990,
+     9707990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5876,7 +5876,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6849990,
+     6815990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5901,8 +5901,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6782990,
-   "hasta": 9751990,
+   "desde": 6752990,
+   "hasta": 9707990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5918,7 +5918,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7608990,
+     7571990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5933,7 +5933,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     8902990,
+     8853990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5948,7 +5948,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10534990,
+     10484990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5963,7 +5963,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7587990,
+     7547990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5988,8 +5988,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7587990,
-   "hasta": 10534990,
+   "desde": 7547990,
+   "hasta": 10484990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6005,7 +6005,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5914990,
+     5891990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6020,7 +6020,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7384990,
+     7347990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6035,7 +6035,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8772990,
+     8737990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6050,7 +6050,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5926990,
+     5899990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6075,8 +6075,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5914990,
-   "hasta": 8772990,
+   "desde": 5891990,
+   "hasta": 8737990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6092,7 +6092,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6205990,
+     6179990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6107,7 +6107,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7609990,
+     7570990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6122,7 +6122,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9033990,
+     8995990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6137,7 +6137,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6172990,
+     6143990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6162,8 +6162,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6172990,
-   "hasta": 9033990,
+   "desde": 6143990,
+   "hasta": 8995990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6179,7 +6179,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7949990,
+     7909990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6194,7 +6194,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9711990,
+     9655990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6209,7 +6209,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10085990,
+     10039990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6224,7 +6224,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7062990,
+     7027990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6249,8 +6249,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7062990,
-   "hasta": 10085990,
+   "desde": 7027990,
+   "hasta": 10039990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6266,7 +6266,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8459990,
+     8416990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6281,7 +6281,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10194990,
+     10134990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6296,7 +6296,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10582990,
+     10532990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6311,7 +6311,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7545990,
+     7506990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6336,8 +6336,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7545990,
-   "hasta": 10582990,
+   "desde": 7506990,
+   "hasta": 10532990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6353,7 +6353,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8021990,
+     7981990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6368,7 +6368,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9780990,
+     9724990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6383,7 +6383,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10156990,
+     10109990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6398,7 +6398,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7131990,
+     7095990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6423,8 +6423,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7131990,
-   "hasta": 10156990,
+   "desde": 7095990,
+   "hasta": 10109990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6440,7 +6440,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8386990,
+     8343990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6455,7 +6455,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10125990,
+     10066990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6470,7 +6470,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10511990,
+     10462990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6485,7 +6485,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7476990,
+     7437990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6510,8 +6510,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7476990,
-   "hasta": 10511990,
+   "desde": 7437990,
+   "hasta": 10462990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6527,7 +6527,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7820990,
+     7781990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6542,7 +6542,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9642990,
+     9587990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6557,7 +6557,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10014990,
+     9968990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6572,7 +6572,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6993990,
+     6959990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6597,8 +6597,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6993990,
-   "hasta": 10014990,
+   "desde": 6959990,
+   "hasta": 9968990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6614,7 +6614,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8313990,
+     8271990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6629,7 +6629,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10056990,
+     9997990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6644,7 +6644,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10440990,
+     10391990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6659,7 +6659,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7407990,
+     7369990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6684,8 +6684,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7407990,
-   "hasta": 10440990,
+   "desde": 7369990,
+   "hasta": 10391990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6701,7 +6701,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8240990,
+     8198990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6716,7 +6716,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9987990,
+     9929990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6731,7 +6731,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10369990,
+     10321990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6746,7 +6746,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7338990,
+     7301990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6771,8 +6771,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7338990,
-   "hasta": 10369990,
+   "desde": 7301990,
+   "hasta": 10321990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6788,7 +6788,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7584990,
+     7547990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6803,7 +6803,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9366990,
+     9313990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6818,7 +6818,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9729990,
+     9686990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6833,7 +6833,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6718990,
+     6685990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6858,8 +6858,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6718990,
-   "hasta": 9729990,
+   "desde": 6685990,
+   "hasta": 9686990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6875,7 +6875,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5253990,
+     5235990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6890,7 +6890,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     5052990,
+     5033990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6905,7 +6905,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6602990,
+     6583990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6920,7 +6920,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     4977990,
+     4958990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6935,7 +6935,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3165990,
+     3156990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -6950,7 +6950,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3110990,
+     3100990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -6976,8 +6976,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3110990,
-   "hasta": 6602990,
+   "desde": 3100990,
+   "hasta": 6583990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/hm-alma-de-bayahibe/",
    "experiencias": null
@@ -6993,7 +6993,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     4957990,
+     4941990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7008,7 +7008,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     4751990,
+     4734990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7023,7 +7023,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6423990,
+     6405990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7038,7 +7038,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     4843990,
+     4825990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7053,7 +7053,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3091990,
+     3082990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -7068,7 +7068,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3035990,
+     3026990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -7094,8 +7094,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3035990,
-   "hasta": 6423990,
+   "desde": 3026990,
+   "hasta": 6405990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/whala-bavaro/",
    "experiencias": null
@@ -7111,7 +7111,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5073990,
+     5056990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7126,7 +7126,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     4907990,
+     4889990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7141,7 +7141,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6590990,
+     6571990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7156,7 +7156,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5017990,
+     4997990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7171,7 +7171,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3173990,
+     3163990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -7186,7 +7186,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3117990,
+     3108990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -7212,8 +7212,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3117990,
-   "hasta": 6590990,
+   "desde": 3108990,
+   "hasta": 6571990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/whala-bavaro/",
    "experiencias": null
