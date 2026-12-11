@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08",
- "generado_hora": "19:06",
+ "generado": "2026-12-11",
+ "generado_hora": "01:35",
  "acomodacion": "doble",
  "productos": [
   {
@@ -1238,21 +1238,6 @@
    "codigo": "CTG-ARBE-4D3N-PC-EST",
    "fechas": [
     [
-     "2026-12-09",
-     "2026-12-12",
-     1844990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
-    [
      "2026-12-16",
      "2026-12-19",
      1811990,
@@ -1343,7 +1328,7 @@
    ],
    "desde": 1811990,
    "hasta": 3669990,
-   "n_fechas": 6,
+   "n_fechas": 5,
    "galeria": "https://galerias.trvely.com.co/arena-beach/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -1355,21 +1340,6 @@
    "noches": 3,
    "codigo": "CTG-ATLX-4D3N-DC-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1723990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -1598,7 +1568,7 @@
    ],
    "desde": 1430990,
    "hasta": 3461990,
-   "n_fechas": 15,
+   "n_fechas": 14,
    "galeria": "https://galerias.trvely.com.co/atlantic-lux/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -1610,21 +1580,6 @@
    "noches": 3,
    "codigo": "CTG-ATLX-4D3N-DC-SUP",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1797990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -1853,7 +1808,7 @@
    ],
    "desde": 1498990,
    "hasta": 3557990,
-   "n_fechas": 15,
+   "n_fechas": 14,
    "galeria": "https://galerias.trvely.com.co/atlantic-lux/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -1865,21 +1820,6 @@
    "noches": 3,
    "codigo": "CTG-ATLX-4D3N-PC-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1889990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -2108,7 +2048,7 @@
    ],
    "desde": 1568990,
    "hasta": 3626990,
-   "n_fechas": 15,
+   "n_fechas": 14,
    "galeria": "https://galerias.trvely.com.co/atlantic-lux/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -2120,21 +2060,6 @@
    "noches": 3,
    "codigo": "CTG-ATLX-4D3N-PC-SUP",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1963990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -2363,7 +2288,7 @@
    ],
    "desde": 1636990,
    "hasta": 3722990,
-   "n_fechas": 15,
+   "n_fechas": 14,
    "galeria": "https://galerias.trvely.com.co/atlantic-lux/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -2375,21 +2300,6 @@
    "noches": 3,
    "codigo": "CTG-BHC-4D3N-DC-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1885990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -2438,7 +2348,7 @@
    ],
    "desde": 1852990,
    "hasta": 2047990,
-   "n_fechas": 3,
+   "n_fechas": 2,
    "galeria": "https://galerias.trvely.com.co/bahia-cartagena/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -2450,21 +2360,6 @@
    "noches": 3,
    "codigo": "CTG-BCD-4D3N-TI-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2222990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -2633,7 +2528,7 @@
    ],
    "desde": 1824990,
    "hasta": 4289990,
-   "n_fechas": 11,
+   "n_fechas": 10,
    "galeria": "https://galerias.trvely.com.co/cartagena-dubai/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -2645,21 +2540,6 @@
    "noches": 3,
    "codigo": "CTG-BCD-4D3N-TI-JS",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2474990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -2828,7 +2708,7 @@
    ],
    "desde": 2076990,
    "hasta": 4614990,
-   "n_fechas": 11,
+   "n_fechas": 10,
    "galeria": "https://galerias.trvely.com.co/cartagena-dubai/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -2840,21 +2720,6 @@
    "noches": 3,
    "codigo": "CTG-BCD-4D3N-TI-MSS",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2593990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3023,7 +2888,7 @@
    ],
    "desde": 2195990,
    "hasta": 4724990,
-   "n_fechas": 11,
+   "n_fechas": 10,
    "galeria": "https://galerias.trvely.com.co/cartagena-dubai/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3035,21 +2900,6 @@
    "noches": 3,
    "codigo": "CTG-BCD-4D3N-TI-SUP",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2332990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3218,7 +3068,7 @@
    ],
    "desde": 1933990,
    "hasta": 4461990,
-   "n_fechas": 11,
+   "n_fechas": 10,
    "galeria": "https://galerias.trvely.com.co/cartagena-dubai/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3230,21 +3080,6 @@
    "noches": 3,
    "codigo": "CTG-CTP-4D3N-PC-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1623990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3323,7 +3158,7 @@
    ],
    "desde": 1595990,
    "hasta": 3479990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/cartagena-premium/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3335,21 +3170,6 @@
    "noches": 3,
    "codigo": "CTG-CDI-4D3N-DES-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1783990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3441,9 +3261,9 @@
     "Traslado Hotel Cartagena -> Aeropuerto CTG",
     "Traslado Aeropuerto CTG -> Hotel Cartagena"
    ],
-   "desde": 1783990,
+   "desde": 1897990,
    "hasta": 3592990,
-   "n_fechas": 6,
+   "n_fechas": 5,
    "galeria": "https://galerias.trvely.com.co/corales-de-indias/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3455,21 +3275,6 @@
    "noches": 3,
    "codigo": "CTG-CDI-4D3N-DES-JS",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2030990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3561,9 +3366,9 @@
     "Traslado Aeropuerto CTG -> Hotel Cartagena",
     "Traslado Hotel Cartagena -> Aeropuerto CTG"
    ],
-   "desde": 2030990,
+   "desde": 2143990,
    "hasta": 3838990,
-   "n_fechas": 6,
+   "n_fechas": 5,
    "galeria": "https://galerias.trvely.com.co/corales-de-indias/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3575,21 +3380,6 @@
    "noches": 3,
    "codigo": "CTG-CDS-4D3N-PC-EST-SEV",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1641990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3743,7 +3533,7 @@
    ],
    "desde": 1309990,
    "hasta": 3332990,
-   "n_fechas": 10,
+   "n_fechas": 9,
    "galeria": "https://galerias.trvely.com.co/costa-del-sol/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3755,21 +3545,6 @@
    "noches": 3,
    "codigo": "CTG-CDS-4D3N-PC-SUP-AND",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1681990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -3923,7 +3698,7 @@
    ],
    "desde": 1346990,
    "hasta": 3377990,
-   "n_fechas": 10,
+   "n_fechas": 9,
    "galeria": "https://galerias.trvely.com.co/costa-del-sol/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -3935,21 +3710,6 @@
    "noches": 3,
    "codigo": "CTG-CDS-4D3N-PC-VM-AND",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1790990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4103,7 +3863,7 @@
    ],
    "desde": 1438990,
    "hasta": 3486990,
-   "n_fechas": 10,
+   "n_fechas": 9,
    "galeria": "https://galerias.trvely.com.co/costa-del-sol/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4115,21 +3875,6 @@
    "noches": 3,
    "codigo": "CTG-CDS-4D3N-PC-VM-SEV",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1746990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4283,7 +4028,7 @@
    ],
    "desde": 1401990,
    "hasta": 3442990,
-   "n_fechas": 10,
+   "n_fechas": 9,
    "galeria": "https://galerias.trvely.com.co/costa-del-sol/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4295,21 +4040,6 @@
    "noches": 3,
    "codigo": "CTG-DPB-4D3N-TI-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1880990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4388,7 +4118,7 @@
    ],
    "desde": 1846990,
    "hasta": 3856990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-bocagrande/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4400,21 +4130,6 @@
    "noches": 3,
    "codigo": "CTG-DPB-4D3N-TI-JS",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2316990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4493,7 +4208,7 @@
    ],
    "desde": 2282990,
    "hasta": 4470990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-bocagrande/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4505,21 +4220,6 @@
    "noches": 3,
    "codigo": "CTG-DPB-4D3N-TI-MSS",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2164990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4598,7 +4298,7 @@
    ],
    "desde": 2130990,
    "hasta": 4256990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-bocagrande/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4610,21 +4310,6 @@
    "noches": 3,
    "codigo": "CTG-DPB-4D3N-TI-SUP",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1915990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4703,7 +4388,7 @@
    ],
    "desde": 1882990,
    "hasta": 3906990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-bocagrande/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4715,21 +4400,6 @@
    "noches": 3,
    "codigo": "CTG-DPB-4D3N-TI-VM",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     2123990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4808,7 +4478,7 @@
    ],
    "desde": 2090990,
    "hasta": 4199990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-bocagrande/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4820,21 +4490,6 @@
    "noches": 3,
    "codigo": "CTG-DPCH-4D3N-DES-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1405990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -4913,7 +4568,7 @@
    ],
    "desde": 1377990,
    "hasta": 3340990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-centro-historico/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -4925,21 +4580,6 @@
    "noches": 3,
    "codigo": "CTG-DPCH-4D3N-DES-SUP",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1527990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -5018,7 +4658,7 @@
    ],
    "desde": 1499990,
    "hasta": 3613990,
-   "n_fechas": 5,
+   "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/dorado-plaza-centro-historico/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -5030,21 +4670,6 @@
    "noches": 3,
    "codigo": "CTG-TFL-4D3N-DC-EST",
    "fechas": [
-    [
-     "2026-12-09",
-     "2026-12-12",
-     1517990,
-     {
-      "ai": "JetSMART",
-      "si": "08:20",
-      "li": "09:57",
-      "ar": "JetSMART",
-      "sr": "12:42",
-      "lr": "21:20",
-      "ei": false,
-      "er": false
-     }
-    ],
     [
      "2026-12-16",
      "2026-12-19",
@@ -5271,7 +4896,7 @@
    ],
    "desde": 1185990,
    "hasta": 3360990,
-   "n_fechas": 15,
+   "n_fechas": 14,
    "galeria": "https://galerias.trvely.com.co/toledo-fl/",
    "experiencias": "https://experiencias.trvely.com.co/cartagena/"
   },
@@ -5657,7 +5282,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5774990,
+     5771990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5672,7 +5297,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7209990,
+     7203990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5687,7 +5312,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8570990,
+     8565990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5702,7 +5327,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5736990,
+     5733990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5727,8 +5352,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5736990,
-   "hasta": 8570990,
+   "desde": 5733990,
+   "hasta": 8565990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5744,7 +5369,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6018990,
+     6014990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5759,7 +5384,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7433990,
+     7428990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5774,7 +5399,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8831990,
+     8825990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5789,7 +5414,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5982990,
+     5978990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5814,8 +5439,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5982990,
-   "hasta": 8831990,
+   "desde": 5978990,
+   "hasta": 8825990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5831,7 +5456,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6777990,
+     6772990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5846,7 +5471,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     8219990,
+     8213990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5861,7 +5486,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9743990,
+     9736990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5876,7 +5501,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6842990,
+     6837990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5901,8 +5526,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6777990,
-   "hasta": 9743990,
+   "desde": 6772990,
+   "hasta": 9736990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -5918,7 +5543,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7601990,
+     7596990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5933,7 +5558,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     8893990,
+     8886990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5948,7 +5573,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10524990,
+     10517990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -5963,7 +5588,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7579990,
+     7573990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -5988,8 +5613,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7579990,
-   "hasta": 10524990,
+   "desde": 7573990,
+   "hasta": 10517990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6005,7 +5630,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5910990,
+     5906990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6020,7 +5645,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7377990,
+     7372990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6035,7 +5660,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     8765990,
+     8760990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6050,7 +5675,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5921990,
+     5917990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6075,8 +5700,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 5910990,
-   "hasta": 8765990,
+   "desde": 5906990,
+   "hasta": 8760990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6092,7 +5717,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     6200990,
+     6196990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6107,7 +5732,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     7602990,
+     7596990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6122,7 +5747,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9026990,
+     9020990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6137,7 +5762,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6166990,
+     6162990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6162,8 +5787,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6166990,
-   "hasta": 9026990,
+   "desde": 6162990,
+   "hasta": 9020990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-bavaro/",
    "experiencias": null
@@ -6179,7 +5804,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7941990,
+     7935990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6194,7 +5819,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9700990,
+     9692990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6209,7 +5834,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10076990,
+     10069990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6224,7 +5849,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7056990,
+     7050990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6249,8 +5874,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7056990,
-   "hasta": 10076990,
+   "desde": 7050990,
+   "hasta": 10069990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6266,7 +5891,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8451990,
+     8444990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6281,7 +5906,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10182990,
+     10173990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6296,7 +5921,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10573990,
+     10565990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6311,7 +5936,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7538990,
+     7532990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6336,8 +5961,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7538990,
-   "hasta": 10573990,
+   "desde": 7532990,
+   "hasta": 10565990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6353,7 +5978,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8014990,
+     8008990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6368,7 +5993,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9769990,
+     9761990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6383,7 +6008,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10147990,
+     10140990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6398,7 +6023,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7125990,
+     7119990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6423,8 +6048,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7125990,
-   "hasta": 10147990,
+   "desde": 7119990,
+   "hasta": 10140990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6440,7 +6065,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8378990,
+     8371990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6455,7 +6080,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10113990,
+     10105990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6470,7 +6095,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10502990,
+     10494990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6485,7 +6110,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7469990,
+     7463990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6510,8 +6135,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7469990,
-   "hasta": 10502990,
+   "desde": 7463990,
+   "hasta": 10494990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6527,7 +6152,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7813990,
+     7807990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6542,7 +6167,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9631990,
+     9623990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6557,7 +6182,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10005990,
+     9998990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6572,7 +6197,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6987990,
+     6982990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6597,8 +6222,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6987990,
-   "hasta": 10005990,
+   "desde": 6982990,
+   "hasta": 9998990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6614,7 +6239,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8305990,
+     8299990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6629,7 +6254,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     10045990,
+     10036990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6644,7 +6269,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10431990,
+     10423990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6659,7 +6284,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7400990,
+     7394990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6684,8 +6309,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7400990,
-   "hasta": 10431990,
+   "desde": 7394990,
+   "hasta": 10423990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6701,7 +6326,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     8232990,
+     8226990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6716,7 +6341,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9976990,
+     9967990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6731,7 +6356,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     10360990,
+     10352990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6746,7 +6371,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     7331990,
+     7325990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6771,8 +6396,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 7331990,
-   "hasta": 10360990,
+   "desde": 7325990,
+   "hasta": 10352990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6788,7 +6413,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     7577990,
+     7571990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6803,7 +6428,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     9356990,
+     9348990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6818,7 +6443,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     9721990,
+     9715990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6833,7 +6458,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     6711990,
+     6706990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6858,8 +6483,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 6711990,
-   "hasta": 9721990,
+   "desde": 6706990,
+   "hasta": 9715990,
    "n_fechas": 4,
    "galeria": "https://galerias.trvely.com.co/catalonia-royal-la-romana/",
    "experiencias": null
@@ -6875,7 +6500,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5250990,
+     5247990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6890,7 +6515,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     5049990,
+     5046990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6905,7 +6530,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6598990,
+     6595990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -6920,7 +6545,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     4974990,
+     4971990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -6935,7 +6560,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3163990,
+     3162990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -6950,7 +6575,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3108990,
+     3106990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -6976,8 +6601,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3108990,
-   "hasta": 6598990,
+   "desde": 3106990,
+   "hasta": 6595990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/hm-alma-de-bayahibe/",
    "experiencias": null
@@ -6993,7 +6618,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     4954990,
+     4952990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7008,7 +6633,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     4748990,
+     4745990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7023,7 +6648,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6420990,
+     6417990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7038,7 +6663,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     4840990,
+     4837990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7053,7 +6678,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3089990,
+     3088990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -7068,7 +6693,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3034990,
+     3032990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -7094,8 +6719,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3034990,
-   "hasta": 6420990,
+   "desde": 3032990,
+   "hasta": 6417990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/whala-bavaro/",
    "experiencias": null
@@ -7111,7 +6736,7 @@
     [
      "2026-12-21",
      "2026-12-25",
-     5070990,
+     5068990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7126,7 +6751,7 @@
     [
      "2026-12-25",
      "2026-12-29",
-     4904990,
+     4901990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7141,7 +6766,7 @@
     [
      "2027-01-01",
      "2027-01-05",
-     6586990,
+     6583990,
      {
       "ai": "Avianca",
       "si": "07:45",
@@ -7156,7 +6781,7 @@
     [
      "2027-01-16",
      "2027-01-20",
-     5013990,
+     5010990,
      {
       "ai": "Wingo",
       "si": "09:10",
@@ -7171,7 +6796,7 @@
     [
      "2027-09-09",
      "2027-09-13",
-     3171990,
+     3169990,
      {
       "ai": "Wingo",
       "si": "10:30",
@@ -7186,7 +6811,7 @@
     [
      "2027-09-13",
      "2027-09-17",
-     3115990,
+     3114990,
      {
       "ai": "Wingo",
       "si": "08:45",
@@ -7212,8 +6837,8 @@
     "Traslado privado PUJ - hotel Punta Cana",
     "Traslado privado hotel Punta Cana - PUJ"
    ],
-   "desde": 3115990,
-   "hasta": 6586990,
+   "desde": 3114990,
+   "hasta": 6583990,
    "n_fechas": 6,
    "galeria": "https://galerias.trvely.com.co/whala-bavaro/",
    "experiencias": null
